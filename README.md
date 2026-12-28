@@ -3,7 +3,7 @@
 
 I started my coding journey as a software development student with a passion for learning everything I could about the programming world. Initially, I explored PHP, and soon developed a deep appreciation for **C#** and **ASP.NET**. Today, I build across both the .NET ecosystem and modern edge-deployed web stacks.
 
-> **Focus:** Clean architecture, privacy-first web tooling, accessible UI, and lean self-hosted infrastructure.
+> **Focus:** Clean architecture, security-first engineering, privacy-first web tooling, accessible UI, and lean self-hosted infrastructure.
 
 ---
 
